@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# VS Code
+.vscode/
+
+# Fichiers temporaires Windows
+Thumbs.db
+Desktop.ini
+
+# Fichiers temporaires Microsoft Office
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# Fichiers de sauvegarde
+*.tmp
+*.bak
+
+# Variables d'environnement
+.env
+.env.*

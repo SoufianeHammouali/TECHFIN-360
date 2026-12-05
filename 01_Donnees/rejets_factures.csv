@@ -1,0 +1,151 @@
+﻿rejet_id;facture_id;code_rejet;motif_rejet;date_rejet;region;type_mission;statut_traitement
+REJ0001;FAC00010;R02;Référence BC manquante ou incorrecte;2026-04-21;Auvergne-Rhône-Alpes;Régie;Corrigé
+REJ0002;FAC00020;R03;Format de facture invalide;2025-04-04;Île-de-France;Forfait;Corrigé
+REJ0003;FAC00030;R04;TVA incohérente;2025-11-07;Auvergne-Rhône-Alpes;Régie;À traiter
+REJ0004;FAC00040;R05;Données fournisseur incomplètes;2026-02-27;Pays de la Loire;Régie;Corrigé
+REJ0005;FAC00050;R01;Identifiant fiscal invalide;2026-02-10;Hauts-de-France;Forfait;Corrigé
+REJ0006;FAC00060;R02;Référence BC manquante ou incorrecte;2025-07-09;Pays de la Loire;Régie;En cours
+REJ0007;FAC00070;R03;Format de facture invalide;2025-11-28;Pays de la Loire;Forfait;En cours
+REJ0008;FAC00080;R04;TVA incohérente;2026-11-22;Nouvelle-Aquitaine;Régie;Corrigé
+REJ0009;FAC00090;R05;Données fournisseur incomplètes;2026-10-05;Pays de la Loire;Régie;Corrigé
+REJ0010;FAC00100;R01;Identifiant fiscal invalide;2025-04-20;Bretagne;Forfait;Corrigé
+REJ0011;FAC00110;R02;Référence BC manquante ou incorrecte;2025-11-20;Île-de-France;Régie;Corrigé
+REJ0012;FAC00120;R03;Format de facture invalide;2026-03-29;Occitanie;Régie;En cours
+REJ0013;FAC00130;R04;TVA incohérente;2026-08-26;Auvergne-Rhône-Alpes;Régie;Corrigé
+REJ0014;FAC00140;R05;Données fournisseur incomplètes;2026-02-04;Île-de-France;Régie;En cours
+REJ0015;FAC00150;R01;Identifiant fiscal invalide;2025-03-29;Occitanie;Forfait;En cours
+REJ0016;FAC00160;R02;Référence BC manquante ou incorrecte;2026-06-10;Pays de la Loire;Régie;À traiter
+REJ0017;FAC00170;R03;Format de facture invalide;2025-07-01;Hauts-de-France;Régie;À traiter
+REJ0018;FAC00180;R04;TVA incohérente;2025-11-06;Auvergne-Rhône-Alpes;Forfait;En cours
+REJ0019;FAC00190;R05;Données fournisseur incomplètes;2025-04-10;Pays de la Loire;Régie;Corrigé
+REJ0020;FAC00200;R01;Identifiant fiscal invalide;2025-11-25;Hauts-de-France;Forfait;Corrigé
+REJ0021;FAC00210;R02;Référence BC manquante ou incorrecte;2025-07-25;Pays de la Loire;Régie;À traiter
+REJ0022;FAC00220;R03;Format de facture invalide;2026-11-23;Bretagne;Régie;Corrigé
+REJ0023;FAC00230;R04;TVA incohérente;2025-12-09;Nouvelle-Aquitaine;Forfait;Corrigé
+REJ0024;FAC00240;R05;Données fournisseur incomplètes;2026-07-30;Occitanie;Régie;Corrigé
+REJ0025;FAC00250;R01;Identifiant fiscal invalide;2025-12-18;Bretagne;Forfait;En cours
+REJ0026;FAC00260;R02;Référence BC manquante ou incorrecte;2025-03-17;Île-de-France;Régie;À traiter
+REJ0027;FAC00270;R03;Format de facture invalide;2025-12-02;Occitanie;Régie;À traiter
+REJ0028;FAC00280;R04;TVA incohérente;2025-11-10;Auvergne-Rhône-Alpes;Forfait;À traiter
+REJ0029;FAC00290;R05;Données fournisseur incomplètes;2025-11-28;Hauts-de-France;Régie;Corrigé
+REJ0030;FAC00300;R01;Identifiant fiscal invalide;2025-07-24;Auvergne-Rhône-Alpes;Régie;Corrigé
+REJ0031;FAC00310;R02;Référence BC manquante ou incorrecte;2026-06-10;Pays de la Loire;Régie;Corrigé
+REJ0032;FAC00320;R03;Format de facture invalide;2026-03-14;Hauts-de-France;Régie;En cours
+REJ0033;FAC00330;R04;TVA incohérente;2026-06-01;Auvergne-Rhône-Alpes;Forfait;Corrigé
+REJ0034;FAC00340;R05;Données fournisseur incomplètes;2025-12-27;Bretagne;Régie;Corrigé
+REJ0035;FAC00350;R01;Identifiant fiscal invalide;2026-09-23;Nouvelle-Aquitaine;Régie;Corrigé
+REJ0036;FAC00360;R02;Référence BC manquante ou incorrecte;2025-12-01;Pays de la Loire;Forfait;En cours
+REJ0037;FAC00370;R03;Format de facture invalide;2025-12-16;Bretagne;Régie;En cours
+REJ0038;FAC00380;R04;TVA incohérente;2025-11-02;Nouvelle-Aquitaine;Forfait;En cours
+REJ0039;FAC00390;R05;Données fournisseur incomplètes;2025-05-10;Occitanie;Régie;À traiter
+REJ0040;FAC00400;R01;Identifiant fiscal invalide;2026-11-17;Auvergne-Rhône-Alpes;Régie;En cours
+REJ0041;FAC00410;R02;Référence BC manquante ou incorrecte;2025-10-22;Île-de-France;Forfait;En cours
+REJ0042;FAC00420;R03;Format de facture invalide;2026-02-03;Auvergne-Rhône-Alpes;Régie;En cours
+REJ0043;FAC00430;R04;TVA incohérente;2026-01-28;Pays de la Loire;Régie;Corrigé
+REJ0044;FAC00440;R05;Données fournisseur incomplètes;2026-04-30;Hauts-de-France;Régie;À traiter
+REJ0045;FAC00450;R01;Identifiant fiscal invalide;2025-03-21;Auvergne-Rhône-Alpes;Régie;Corrigé
+REJ0046;FAC00460;R02;Référence BC manquante ou incorrecte;2025-06-09;Pays de la Loire;Forfait;Corrigé
+REJ0047;FAC00470;R03;Format de facture invalide;2026-09-08;Nouvelle-Aquitaine;Régie;Corrigé
+REJ0048;FAC00480;R04;TVA incohérente;2026-05-20;Pays de la Loire;Régie;À traiter
+REJ0049;FAC00490;R05;Données fournisseur incomplètes;2026-12-02;Bretagne;Forfait;En cours
+REJ0050;FAC00500;R01;Identifiant fiscal invalide;2026-10-20;Nouvelle-Aquitaine;Régie;En cours
+REJ0051;FAC00510;R02;Référence BC manquante ou incorrecte;2026-10-23;Pays de la Loire;Forfait;Corrigé
+REJ0052;FAC00520;R03;Format de facture invalide;2025-12-25;Auvergne-Rhône-Alpes;Régie;En cours
+REJ0053;FAC00530;R04;TVA incohérente;2025-02-15;Île-de-France;Régie;Corrigé
+REJ0054;FAC00540;R05;Données fournisseur incomplètes;2025-07-03;Occitanie;Forfait;À traiter
+REJ0055;FAC00550;R01;Identifiant fiscal invalide;2025-06-11;Pays de la Loire;Régie;À traiter
+REJ0056;FAC00560;R02;Référence BC manquante ou incorrecte;2026-06-10;Île-de-France;Forfait;En cours
+REJ0057;FAC00570;R03;Format de facture invalide;2026-02-21;Auvergne-Rhône-Alpes;Régie;Corrigé
+REJ0058;FAC00580;R04;TVA incohérente;2025-08-23;Pays de la Loire;Régie;Corrigé
+REJ0059;FAC00590;R05;Données fournisseur incomplètes;2025-09-16;Hauts-de-France;Forfait;Corrigé
+REJ0060;FAC00600;R01;Identifiant fiscal invalide;2025-04-22;Pays de la Loire;Régie;En cours
+REJ0061;FAC00610;R02;Référence BC manquante ou incorrecte;2026-02-10;Bretagne;Forfait;À traiter
+REJ0062;FAC00620;R03;Format de facture invalide;2026-06-28;Nouvelle-Aquitaine;Régie;À traiter
+REJ0063;FAC00630;R04;TVA incohérente;2026-01-20;Pays de la Loire;Régie;Corrigé
+REJ0064;FAC00640;R05;Données fournisseur incomplètes;2026-01-28;Bretagne;Forfait;À traiter
+REJ0065;FAC00650;R01;Identifiant fiscal invalide;2025-11-21;Île-de-France;Régie;En cours
+REJ0066;FAC00660;R02;Référence BC manquante ou incorrecte;2025-03-31;Occitanie;Régie;À traiter
+REJ0067;FAC00670;R03;Format de facture invalide;2025-11-16;Pays de la Loire;Régie;En cours
+REJ0068;FAC00680;R04;TVA incohérente;2025-08-17;Île-de-France;Régie;Corrigé
+REJ0069;FAC00690;R05;Données fournisseur incomplètes;2026-02-08;Occitanie;Forfait;En cours
+REJ0070;FAC00700;R01;Identifiant fiscal invalide;2025-10-09;Pays de la Loire;Régie;Corrigé
+REJ0071;FAC00710;R02;Référence BC manquante ou incorrecte;2026-11-03;Hauts-de-France;Régie;En cours
+REJ0072;FAC00720;R03;Format de facture invalide;2025-12-06;Auvergne-Rhône-Alpes;Forfait;Corrigé
+REJ0073;FAC00730;R04;TVA incohérente;2025-06-07;Bretagne;Régie;Corrigé
+REJ0074;FAC00740;R05;Données fournisseur incomplètes;2025-03-06;Nouvelle-Aquitaine;Forfait;En cours
+REJ0075;FAC00750;R01;Identifiant fiscal invalide;2026-01-08;Pays de la Loire;Régie;En cours
+REJ0076;FAC00760;R02;Référence BC manquante ou incorrecte;2025-06-20;Bretagne;Forfait;En cours
+REJ0077;FAC00770;R03;Format de facture invalide;2026-07-11;Nouvelle-Aquitaine;Forfait;Corrigé
+REJ0078;FAC00780;R04;TVA incohérente;2025-07-15;Occitanie;Régie;À traiter
+REJ0079;FAC00790;R05;Données fournisseur incomplètes;2025-09-06;Auvergne-Rhône-Alpes;Forfait;Corrigé
+REJ0080;FAC00800;R01;Identifiant fiscal invalide;2025-11-20;Hauts-de-France;Régie;Corrigé
+REJ0081;FAC00810;R02;Référence BC manquante ou incorrecte;2025-05-01;Occitanie;Régie;À traiter
+REJ0082;FAC00820;R03;Format de facture invalide;2026-06-08;Pays de la Loire;Régie;Corrigé
+REJ0083;FAC00830;R04;TVA incohérente;2026-02-13;Hauts-de-France;Régie;Corrigé
+REJ0084;FAC00840;R05;Données fournisseur incomplètes;2025-03-15;Auvergne-Rhône-Alpes;Régie;À traiter
+REJ0085;FAC00850;R01;Identifiant fiscal invalide;2025-06-23;Bretagne;Régie;Corrigé
+REJ0086;FAC00860;R02;Référence BC manquante ou incorrecte;2026-03-26;Nouvelle-Aquitaine;Régie;En cours
+REJ0087;FAC00870;R03;Format de facture invalide;2026-05-24;Auvergne-Rhône-Alpes;Forfait;À traiter
+REJ0088;FAC00880;R04;TVA incohérente;2026-08-21;Bretagne;Régie;Corrigé
+REJ0089;FAC00890;R05;Données fournisseur incomplètes;2026-05-10;Nouvelle-Aquitaine;Forfait;En cours
+REJ0090;FAC00900;R01;Identifiant fiscal invalide;2026-10-05;Pays de la Loire;Forfait;En cours
+REJ0091;FAC00910;R02;Référence BC manquante ou incorrecte;2025-07-22;Auvergne-Rhône-Alpes;Régie;En cours
+REJ0092;FAC00920;R03;Format de facture invalide;2026-06-04;Île-de-France;Forfait;En cours
+REJ0093;FAC00930;R04;TVA incohérente;2025-07-01;Occitanie;Régie;En cours
+REJ0094;FAC00940;R05;Données fournisseur incomplètes;2025-11-12;Auvergne-Rhône-Alpes;Forfait;À traiter
+REJ0095;FAC00950;R01;Identifiant fiscal invalide;2026-08-30;Hauts-de-France;Régie;En cours
+REJ0096;FAC00960;R02;Référence BC manquante ou incorrecte;2025-07-20;Auvergne-Rhône-Alpes;Régie;À traiter
+REJ0097;FAC00970;R03;Format de facture invalide;2026-04-03;Pays de la Loire;Forfait;À traiter
+REJ0098;FAC00980;R04;TVA incohérente;2025-08-16;Nouvelle-Aquitaine;Régie;À traiter
+REJ0099;FAC00990;R05;Données fournisseur incomplètes;2025-06-04;Auvergne-Rhône-Alpes;Régie;À traiter
+REJ0100;FAC01000;R01;Identifiant fiscal invalide;2026-07-04;Bretagne;Régie;Corrigé
+REJ0101;FAC01010;R02;Référence BC manquante ou incorrecte;2025-02-18;Nouvelle-Aquitaine;Régie;Corrigé
+REJ0102;FAC01020;R03;Format de facture invalide;2025-11-05;Pays de la Loire;Forfait;En cours
+REJ0103;FAC01030;R04;TVA incohérente;2026-06-12;Auvergne-Rhône-Alpes;Régie;Corrigé
+REJ0104;FAC01040;R05;Données fournisseur incomplètes;2025-05-15;Île-de-France;Régie;À traiter
+REJ0105;FAC01050;R01;Identifiant fiscal invalide;2026-01-15;Occitanie;Forfait;À traiter
+REJ0106;FAC01060;R02;Référence BC manquante ou incorrecte;2025-10-28;Auvergne-Rhône-Alpes;Régie;En cours
+REJ0107;FAC01070;R03;Format de facture invalide;2026-07-29;Île-de-France;Forfait;À traiter
+REJ0108;FAC01080;R04;TVA incohérente;2025-07-21;Auvergne-Rhône-Alpes;Régie;Corrigé
+REJ0109;FAC01090;R05;Données fournisseur incomplètes;2025-08-22;Pays de la Loire;Régie;Corrigé
+REJ0110;FAC01100;R01;Identifiant fiscal invalide;2025-03-12;Hauts-de-France;Forfait;À traiter
+REJ0111;FAC01110;R02;Référence BC manquante ou incorrecte;2025-05-15;Pays de la Loire;Régie;Corrigé
+REJ0112;FAC01120;R03;Format de facture invalide;2025-11-04;Pays de la Loire;Forfait;Corrigé
+REJ0113;FAC01130;R04;TVA incohérente;2025-06-04;Nouvelle-Aquitaine;Régie;Corrigé
+REJ0114;FAC01140;R05;Données fournisseur incomplètes;2025-05-08;Pays de la Loire;Régie;À traiter
+REJ0115;FAC01150;R01;Identifiant fiscal invalide;2026-06-27;Bretagne;Forfait;Corrigé
+REJ0116;FAC01160;R02;Référence BC manquante ou incorrecte;2026-03-14;Île-de-France;Régie;Corrigé
+REJ0117;FAC01170;R03;Format de facture invalide;2026-07-07;Occitanie;Régie;Corrigé
+REJ0118;FAC01180;R04;TVA incohérente;2025-03-24;Auvergne-Rhône-Alpes;Régie;À traiter
+REJ0119;FAC01190;R05;Données fournisseur incomplètes;2025-03-07;Île-de-France;Régie;À traiter
+REJ0120;FAC01200;R01;Identifiant fiscal invalide;2026-07-23;Occitanie;Forfait;À traiter
+REJ0121;FAC01210;R02;Référence BC manquante ou incorrecte;2026-04-12;Pays de la Loire;Régie;À traiter
+REJ0122;FAC01220;R03;Format de facture invalide;2025-09-17;Hauts-de-France;Régie;À traiter
+REJ0123;FAC01230;R04;TVA incohérente;2026-08-04;Auvergne-Rhône-Alpes;Forfait;Corrigé
+REJ0124;FAC01240;R05;Données fournisseur incomplètes;2026-11-29;Pays de la Loire;Régie;À traiter
+REJ0125;FAC01250;R01;Identifiant fiscal invalide;2026-07-29;Hauts-de-France;Forfait;Corrigé
+REJ0126;FAC01260;R02;Référence BC manquante ou incorrecte;2026-11-13;Pays de la Loire;Régie;En cours
+REJ0127;FAC01270;R03;Format de facture invalide;2025-09-29;Bretagne;Régie;Corrigé
+REJ0128;FAC01280;R04;TVA incohérente;2026-03-12;Nouvelle-Aquitaine;Forfait;À traiter
+REJ0129;FAC01290;R05;Données fournisseur incomplètes;2026-06-02;Occitanie;Régie;Corrigé
+REJ0130;FAC01300;R01;Identifiant fiscal invalide;2026-11-03;Bretagne;Forfait;À traiter
+REJ0131;FAC01310;R02;Référence BC manquante ou incorrecte;2025-02-23;Île-de-France;Régie;Corrigé
+REJ0132;FAC01320;R03;Format de facture invalide;2025-02-08;Occitanie;Régie;Corrigé
+REJ0133;FAC01330;R04;TVA incohérente;2026-04-08;Auvergne-Rhône-Alpes;Forfait;À traiter
+REJ0134;FAC01340;R05;Données fournisseur incomplètes;2025-11-29;Hauts-de-France;Régie;En cours
+REJ0135;FAC01350;R01;Identifiant fiscal invalide;2025-08-10;Auvergne-Rhône-Alpes;Régie;Corrigé
+REJ0136;FAC01360;R02;Référence BC manquante ou incorrecte;2025-08-23;Pays de la Loire;Régie;Corrigé
+REJ0137;FAC01370;R03;Format de facture invalide;2025-12-19;Hauts-de-France;Régie;Corrigé
+REJ0138;FAC01380;R04;TVA incohérente;2026-08-30;Auvergne-Rhône-Alpes;Forfait;À traiter
+REJ0139;FAC01390;R05;Données fournisseur incomplètes;2025-09-21;Bretagne;Régie;Corrigé
+REJ0140;FAC01400;R01;Identifiant fiscal invalide;2026-10-26;Nouvelle-Aquitaine;Régie;Corrigé
+REJ0141;FAC01410;R02;Référence BC manquante ou incorrecte;2026-10-01;Pays de la Loire;Forfait;En cours
+REJ0142;FAC01420;R03;Format de facture invalide;2025-04-09;Bretagne;Régie;Corrigé
+REJ0143;FAC01430;R04;TVA incohérente;2025-03-21;Nouvelle-Aquitaine;Forfait;À traiter
+REJ0144;FAC01440;R05;Données fournisseur incomplètes;2025-08-24;Occitanie;Régie;À traiter
+REJ0145;FAC01450;R01;Identifiant fiscal invalide;2026-07-01;Auvergne-Rhône-Alpes;Régie;Corrigé
+REJ0146;FAC01460;R02;Référence BC manquante ou incorrecte;2025-06-27;Île-de-France;Forfait;À traiter
+REJ0147;FAC01470;R03;Format de facture invalide;2025-06-18;Auvergne-Rhône-Alpes;Régie;À traiter
+REJ0148;FAC01480;R04;TVA incohérente;2025-10-26;Pays de la Loire;Régie;Corrigé
+REJ0149;FAC01490;R05;Données fournisseur incomplètes;2026-02-13;Hauts-de-France;Régie;Corrigé
+REJ0150;FAC01500;R01;Identifiant fiscal invalide;2025-03-18;Auvergne-Rhône-Alpes;Régie;Corrigé

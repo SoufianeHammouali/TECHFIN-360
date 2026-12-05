@@ -1,0 +1,51 @@
+﻿fournisseur_id;nom_fournisseur;region;statut_fournisseur;delai_paiement_jours
+FOU001;Prestataire IT 001;Pays de la Loire;Actif;45
+FOU002;Prestataire IT 002;Nouvelle-Aquitaine;Actif;30
+FOU003;Prestataire IT 003;Occitanie;Actif;60
+FOU004;Prestataire IT 004;Grand Est;Actif;45
+FOU005;Prestataire IT 005;Bretagne;Actif;30
+FOU006;Prestataire IT 006;Île-de-France;Actif;30
+FOU007;Prestataire IT 007;Auvergne-Rhône-Alpes;Actif;45
+FOU008;Prestataire IT 008;Hauts-de-France;Actif;60
+FOU009;Prestataire IT 009;Pays de la Loire;Actif;60
+FOU010;Prestataire IT 010;Nouvelle-Aquitaine;Actif;60
+FOU011;Prestataire IT 011;Occitanie;Actif;60
+FOU012;Prestataire IT 012;Grand Est;Actif;60
+FOU013;Prestataire IT 013;Bretagne;Actif;45
+FOU014;Prestataire IT 014;Île-de-France;Actif;45
+FOU015;Prestataire IT 015;Auvergne-Rhône-Alpes;Actif;45
+FOU016;Prestataire IT 016;Hauts-de-France;Actif;60
+FOU017;Prestataire IT 017;Pays de la Loire;Inactif;45
+FOU018;Prestataire IT 018;Nouvelle-Aquitaine;Actif;45
+FOU019;Prestataire IT 019;Occitanie;Actif;30
+FOU020;Prestataire IT 020;Grand Est;Actif;60
+FOU021;Prestataire IT 021;Bretagne;Actif;45
+FOU022;Prestataire IT 022;Île-de-France;Actif;60
+FOU023;Prestataire IT 023;Auvergne-Rhône-Alpes;Actif;60
+FOU024;Prestataire IT 024;Hauts-de-France;Actif;45
+FOU025;Prestataire IT 025;Pays de la Loire;Actif;30
+FOU026;Prestataire IT 026;Nouvelle-Aquitaine;Actif;60
+FOU027;Prestataire IT 027;Occitanie;Actif;60
+FOU028;Prestataire IT 028;Grand Est;Actif;30
+FOU029;Prestataire IT 029;Bretagne;Actif;45
+FOU030;Prestataire IT 030;Île-de-France;Actif;45
+FOU031;Prestataire IT 031;Auvergne-Rhône-Alpes;Actif;30
+FOU032;Prestataire IT 032;Hauts-de-France;Actif;30
+FOU033;Prestataire IT 033;Pays de la Loire;Actif;60
+FOU034;Prestataire IT 034;Nouvelle-Aquitaine;Inactif;30
+FOU035;Prestataire IT 035;Occitanie;Actif;60
+FOU036;Prestataire IT 036;Grand Est;Actif;60
+FOU037;Prestataire IT 037;Bretagne;Actif;60
+FOU038;Prestataire IT 038;Île-de-France;Actif;30
+FOU039;Prestataire IT 039;Auvergne-Rhône-Alpes;Actif;45
+FOU040;Prestataire IT 040;Hauts-de-France;Actif;45
+FOU041;Prestataire IT 041;Pays de la Loire;Actif;45
+FOU042;Prestataire IT 042;Nouvelle-Aquitaine;Actif;60
+FOU043;Prestataire IT 043;Occitanie;Actif;60
+FOU044;Prestataire IT 044;Grand Est;Actif;30
+FOU045;Prestataire IT 045;Bretagne;Actif;30
+FOU046;Prestataire IT 046;Île-de-France;Actif;60
+FOU047;Prestataire IT 047;Auvergne-Rhône-Alpes;Actif;30
+FOU048;Prestataire IT 048;Hauts-de-France;Actif;60
+FOU049;Prestataire IT 049;Pays de la Loire;Actif;30
+FOU050;Prestataire IT 050;Nouvelle-Aquitaine;Actif;60

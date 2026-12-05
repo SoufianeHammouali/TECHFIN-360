@@ -1,0 +1,31 @@
+﻿client_id;nom_client;region;secteur
+CLI001;Client Entreprise 001;Île-de-France;Industrie
+CLI002;Client Entreprise 002;Auvergne-Rhône-Alpes;Retail
+CLI003;Client Entreprise 003;Hauts-de-France;Industrie
+CLI004;Client Entreprise 004;Pays de la Loire;Retail
+CLI005;Client Entreprise 005;Nouvelle-Aquitaine;Services
+CLI006;Client Entreprise 006;Occitanie;Retail
+CLI007;Client Entreprise 007;Grand Est;Retail
+CLI008;Client Entreprise 008;Bretagne;Services
+CLI009;Client Entreprise 009;Île-de-France;Retail
+CLI010;Client Entreprise 010;Auvergne-Rhône-Alpes;Télécom
+CLI011;Client Entreprise 011;Hauts-de-France;Retail
+CLI012;Client Entreprise 012;Pays de la Loire;Services
+CLI013;Client Entreprise 013;Nouvelle-Aquitaine;Banque
+CLI014;Client Entreprise 014;Occitanie;Services
+CLI015;Client Entreprise 015;Grand Est;Banque
+CLI016;Client Entreprise 016;Bretagne;Retail
+CLI017;Client Entreprise 017;Île-de-France;Télécom
+CLI018;Client Entreprise 018;Auvergne-Rhône-Alpes;Télécom
+CLI019;Client Entreprise 019;Hauts-de-France;Services
+CLI020;Client Entreprise 020;Pays de la Loire;Assurance
+CLI021;Client Entreprise 021;Nouvelle-Aquitaine;Assurance
+CLI022;Client Entreprise 022;Occitanie;Banque
+CLI023;Client Entreprise 023;Grand Est;Industrie
+CLI024;Client Entreprise 024;Bretagne;Banque
+CLI025;Client Entreprise 025;Île-de-France;Télécom
+CLI026;Client Entreprise 026;Auvergne-Rhône-Alpes;Assurance
+CLI027;Client Entreprise 027;Hauts-de-France;Télécom
+CLI028;Client Entreprise 028;Pays de la Loire;Banque
+CLI029;Client Entreprise 029;Nouvelle-Aquitaine;Assurance
+CLI030;Client Entreprise 030;Occitanie;Assurance
