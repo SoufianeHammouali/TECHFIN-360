@@ -454,6 +454,7 @@ Depuis la racine du portfolio, ouvrir un terminal et exécuter les commandes sui
 ```bash
 cd 03_Python
 python rapprochement_factures.py
+cd ../04_Facturation_Electronique
 python analyse_rejets.py
 ```
 
